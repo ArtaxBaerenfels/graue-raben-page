@@ -1,2 +1,24 @@
-# graue-raben-page
-Webseite der Grauen Raben
+# Webseite der Grauen Raben
+
+Quelltext von die-grauen-raben.de. Einfache HTML-Seiten, eine Datei `style.css`, kein Baukasten und keine Datenbank.
+
+| Ordner | Seite |
+|---|---|
+| `index.html` | Startseite |
+| `die-raben/` | Ämter, Mitglieder, Figuren |
+| `das-land-der-raben/` | Karte, Dörfer, Satzung, Der Tag des Brandes |
+| `geschichten/`, `elen-vahain-2022-der-rabenmann/` | Geschichten |
+| `ikonografie/` | Bilder |
+| `veranstaltungen/` | Termine, Einladung, Anmeldung |
+| `impressum-disclaimer/` | Impressum und Datenschutz |
+| `hello-world/`, `log-in/` | Weiterleitungen alter Adressen |
+| `img/`, `fonts/` | Bilder und Schriften |
+
+## Regeln
+
+- Alles hier ist öffentlich. Keine Bankdaten, keine Teilnehmerdaten, kein SL-Wissen.
+- Fotos nur mit Einverständnis der Abgebildeten, keine Kinder.
+- Kopf- und Fußzeile stehen in jeder Seite. Änderungen daran in allen Seiten machen.
+- Änderungen auf `main` gehen automatisch online.
+
+Die Rechte an Texten und Bildern liegen bei den Grauen Raben. Die Schriften Alegreya und Grenze Gotisch stehen unter der SIL Open Font License.
