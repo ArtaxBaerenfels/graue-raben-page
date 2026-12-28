@@ -48,7 +48,7 @@ nav a{display:block;padding:10px 0;color:var(--nebel);text-decoration:none}nav a
 .aemter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin:0 0 56px}
 .aemter div{border-top:2px solid var(--myzel);padding-top:14px}.aemter dt{color:var(--nebel)}.aemter dd a{color:inherit}.aemter dd{margin:0;font:600 29px/1.1 Grenze,serif}
 .namen{list-style:none;padding:0;columns:4 200px;column-gap:34px;font-size:21px}.namen li{padding:5px 0;margin:0;break-inside:avoid}
-.portraits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 22px}.mitglieder{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.portrait{margin:0}.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%}.portrait figcaption{color:var(--nebel);margin-top:10px}.portrait b{display:block;color:var(--weiss);font:600 29px/1.1 Grenze,serif}
+.portraits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 22px}.mitglieder{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.portrait{margin:0}.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%}.portrait.paar{grid-column:span 2}.portrait figcaption{color:var(--nebel);margin-top:10px}.portrait b{display:block;color:var(--weiss);font:600 29px/1.1 Grenze,serif}
 @media(max-width:760px){.mitglieder{grid-template-columns:minmax(0,1fr)}.portraits{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Geschichten */
 .gesch{list-style:none;padding:0;margin:0}.gesch li{margin:0;border-top:1px solid #45494c}.gesch li:last-child{border-bottom:1px solid #45494c}

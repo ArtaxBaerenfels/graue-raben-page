@@ -20,7 +20,7 @@ Quelltext von die-grauen-raben.de. Einfache HTML-Seiten, eine Datei `style.css`,
 - Fotos nur mit Einverständnis der Abgebildeten, keine Kinder.
 - Kopf- und Fußzeile stehen in jeder Seite. Änderungen daran in allen Seiten machen.
 - Nach Änderungen an `style.css` in allen Seiten die Zahl hinter `style.css?v=` erhöhen, sonst zeigen Browser noch die alte Gestaltung.
-- Porträts als `img/portrait-name.webp`, als `<figure>` in `.portraits` auf „Die Raben“ und „Bilder“. Künstler nur nennen, wenn gesichert (Signatur prüfen).
+- Porträts als `img/portrait-name.webp`, als `<figure>` in `.portraits` auf „Die Raben“ und „Bilder“. Unterschrift immer „Gemalt von Morgenroth“ (Künstlername, keinen bürgerlichen Namen nennen).
 - Änderungen auf `main` gehen automatisch online.
 
 Die Rechte an Texten und Bildern liegen bei den Grauen Raben. Die Schriften Alegreya und Grenze Gotisch stehen unter der SIL Open Font License.
