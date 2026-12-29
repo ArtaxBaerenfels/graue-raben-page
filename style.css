@@ -42,7 +42,7 @@ nav a{display:block;padding:10px 0;color:var(--nebel);text-decoration:none}nav a
 /* Karte */
 .karte{position:relative}.karte img{width:100%}.karte a{position:absolute}.karte a:hover{box-shadow:0 0 0 3px var(--tinte)}
 .dorf{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(20px,4vw,56px);padding-block:clamp(32px,4vw,56px);border-top:2px solid var(--tinte2)}
-.dorf img{width:100%;outline:2px solid var(--tinte2);outline-offset:-2px}.dorf figcaption{font-size:15px;margin-top:6px}.dorf figure{margin:0 0 20px}
+.dorf img{width:100%;outline:2px solid var(--tinte2);outline-offset:-2px}.dorf figcaption{font-size:15px;margin-top:6px}.dorf figure{margin:0 0 20px}.dorf .ansicht{grid-column:1/-1;margin:0}.dorf .ansicht img{outline:0;display:block}.dorf{scroll-margin-top:20px}
 .wege{display:flex;flex-wrap:wrap;gap:4px 26px;margin:0;padding:0;list-style:none}.wege a{display:block;padding:10px 0}
 /* Personen */
 .aemter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin:0 0 56px}

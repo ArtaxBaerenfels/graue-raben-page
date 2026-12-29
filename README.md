@@ -24,3 +24,4 @@ Quelltext von die-grauen-raben.de. Einfache HTML-Seiten, eine Datei `style.css`,
 - Änderungen auf `main` gehen automatisch online.
 
 Die Rechte an Texten und Bildern liegen bei den Grauen Raben. Die Schriften Alegreya und Grenze Gotisch stehen unter der SIL Open Font License.
+- Dorfansichten `img/ansicht-name.webp` sind eigens für diese Seite gezeichnet (Hintergrund läuft in die Pergamentfarbe `#d3b083` aus).
