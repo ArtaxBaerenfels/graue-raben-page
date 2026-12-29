@@ -2,19 +2,19 @@
 @font-face{font-family:Grenze;src:url(fonts/GrenzeGotisch-normal.woff2) format("woff2");font-weight:400 800;font-display:swap}
 @font-face{font-family:Alegreya;src:url(fonts/Alegreya-normal.woff2) format("woff2");font-weight:400 800;font-display:swap}
 @font-face{font-family:Alegreya;src:url(fonts/Alegreya-italic.woff2) format("woff2");font-weight:400 800;font-style:italic;font-display:swap}
-:root{color-scheme:dark;--russ:#101112;--asche:#1c1e20;--nebel:#b9bdc0;--weiss:#f2efe8;--perg:#d3b083;--tinte:#26170c;--tinte2:#54371f;--myzel:#5cc8de}
+:root{color-scheme:dark;--russ:#101112;--asche:#1c1e20;--nebel:#b9bdc0;--weiss:#f2efe8;--perg:#d3b083;--tinte:#26170c;--tinte2:#54371f;--wein:#a92c46;--knopf:#8e2338;--weinhell:#d9697c}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:90px;scroll-behavior:smooth}
 body{margin:0;background:var(--russ);color:var(--weiss);font:18px/1.6 Alegreya,Georgia,serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
-a{color:var(--myzel);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:3px solid var(--myzel);outline-offset:3px}
+a{color:var(--weinhell);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--weinhell);outline-offset:3px}
 h1,h2,h3{font-family:Grenze,"Palatino Linotype",serif;font-weight:600;line-height:1.05;margin:0 0 .5em;text-wrap:balance}
 h1{font-size:clamp(44px,7vw,84px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:27px;margin-top:1.4em}
 p{margin:0 0 1em}ul,ol{margin:0 0 1em;padding-left:1.2em}li{margin-bottom:.35em}
 .band{padding:clamp(44px,7vw,96px) max(5vw,18px)}.in{max-width:1180px;margin:0 auto}.asche{background:var(--asche)}
 .zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}.oben{align-items:start}
-.knopf{display:inline-block;background:var(--myzel);color:#071519;padding:12px 22px;font-weight:700;text-decoration:none;margin:6px 14px 6px 0}.knopf:hover{background:#8fe0f0}
+.knopf{display:inline-block;background:var(--knopf);color:var(--weiss);padding:12px 22px;font-weight:700;text-decoration:none;margin:6px 14px 6px 0}.knopf:hover{background:#8fe0f0}
 .still{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}.still:hover{background:var(--weiss);color:var(--russ)}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--weiss);color:#000;padding:10px;z-index:9}
 /* Kopf */
@@ -22,7 +22,7 @@ p{margin:0 0 1em}ul,ol{margin:0 0 1em;padding-left:1.2em}li{margin-bottom:.35em}
 .kopf>div{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:4px 34px;align-items:center;justify-content:space-between}
 .marke{display:flex;align-items:center;gap:14px;font:600 27px/1 Grenze,serif;color:var(--weiss);text-decoration:none}.marke img{width:70px}
 nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:0 24px;margin:0;padding:0}nav li{margin:0}
-nav a{display:block;padding:10px 0;color:var(--nebel);text-decoration:none}nav a:hover{color:var(--weiss)}nav a[aria-current]{color:var(--weiss);box-shadow:inset 0 -2px var(--myzel)}
+nav a{display:block;padding:10px 0;color:var(--nebel);text-decoration:none}nav a:hover{color:var(--weiss)}nav a[aria-current]{color:var(--weiss);box-shadow:inset 0 -2px var(--wein)}
 /* Titelbilder */
 .held{position:relative;display:grid;align-items:end;min-height:min(78vh,760px);isolation:isolate;padding:180px max(5vw,18px) clamp(30px,5vw,64px)}
 .held>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
@@ -46,14 +46,14 @@ nav a{display:block;padding:10px 0;color:var(--nebel);text-decoration:none}nav a
 .wege{display:flex;flex-wrap:wrap;gap:4px 26px;margin:0;padding:0;list-style:none}.wege a{display:block;padding:10px 0}
 /* Personen */
 .aemter{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin:0 0 56px}
-.aemter div{border-top:2px solid var(--myzel);padding-top:14px}.aemter dt{color:var(--nebel)}.aemter dd a{color:inherit}.aemter dd{margin:0;font:600 29px/1.1 Grenze,serif}
+.aemter div{border-top:2px solid var(--wein);padding-top:14px}.aemter dt{color:var(--nebel)}.aemter dd a{color:inherit}.aemter dd{margin:0;font:600 29px/1.1 Grenze,serif}
 .namen{list-style:none;padding:0;columns:4 200px;column-gap:34px;font-size:21px}.namen li{padding:5px 0;margin:0;break-inside:avoid}
 .portraits{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 22px}.mitglieder{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}.portrait{margin:0}.portrait img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%}.portraits .portrait{grid-column:span 3}.portraits .paar{grid-column:span 6}.portrait figcaption{color:var(--nebel);margin-top:10px}.portrait b{display:block;color:var(--weiss);font:600 29px/1.1 Grenze,serif}
 @media(max-width:760px){.mitglieder{grid-template-columns:minmax(0,1fr)}.portraits{grid-template-columns:repeat(2,minmax(0,1fr))}.portraits .portrait{grid-column:span 1}.portraits .paar{grid-column:span 2}}
 .portrait b a,.namen a{color:inherit}.person{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,64px);align-items:start}.person .text{margin:0;font-size:23px}.person figcaption{color:inherit}@media(max-width:760px){.person{grid-template-columns:minmax(0,1fr)}}
 /* Geschichten */
 .gesch{list-style:none;padding:0;margin:0}.gesch li{margin:0;border-top:1px solid #45494c}.gesch li:last-child{border-bottom:1px solid #45494c}
-.gesch a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 48px;padding:26px 0;color:inherit;text-decoration:none}.gesch b{font:600 32px/1.05 Grenze,serif}.gesch a:hover b{color:var(--myzel)}.gesch span{color:var(--nebel)}
+.gesch a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:6px 48px;padding:26px 0;color:inherit;text-decoration:none}.gesch b{font:600 32px/1.05 Grenze,serif}.gesch a:hover b{color:var(--weinhell)}.gesch span{color:var(--nebel)}
 /* Bilder */
 .bilder{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 26px}.bilder figure{margin:0}.bilder .breit{grid-column:1/-1}.bilder img{width:100%}.bilder figcaption{color:var(--nebel);margin-top:8px}
 /* Veranstaltung */
