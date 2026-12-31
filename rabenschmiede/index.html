@@ -17,6 +17,7 @@
 .schmiede input[type=text]{width:100%;max-width:420px;font:inherit;padding:12px 14px;border:2px solid var(--tinte2);background:#ead2ae;color:var(--tinte);border-radius:0}
 .schmiede fieldset{border:0;padding:0;margin:30px 0 0;min-width:0}
 .schmiede legend{font-weight:700;padding:0;margin-bottom:10px}
+.gruppe{font-size:27px;margin:20px 0 10px}
 .wahl{display:flex;flex-wrap:wrap;gap:10px}
 .wahl label{position:relative;cursor:pointer}
 .wahl input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
@@ -49,7 +50,7 @@
 <form id="schmiede" novalidate>
 <label class="feld" for="name">Name deines Raben</label><input type="text" id="name" maxlength="50" autocomplete="off" spellcheck="false">
 <fieldset><legend>Im Text heißt es</legend><div class="wahl"><label><input type="radio" name="form" value="er" checked><span>er</span></label><label><input type="radio" name="form" value="sie"><span>sie</span></label></div></fieldset>
-<fieldset><legend>Fünf Eigenschaften, ganz ehrlich</legend><div class="wahl" id="liste"></div></fieldset>
+<fieldset><legend>Fünf Eigenschaften, ganz ehrlich</legend><div id="listen"><h2 class="gruppe" id="gh">Heldenhaft</h2><div class="wahl" id="helden" role="group" aria-labelledby="gh"></div><h2 class="gruppe" id="gw">Weniger heldenhaft</h2><div class="wahl" id="liste" role="group" aria-labelledby="gw"></div></div></fieldset>
 <div class="reihe"><button class="haupt" type="submit">Text schmieden</button><button type="button" id="zufall">Zufällig wählen</button><button type="button" id="leeren">Auswahl leeren</button><p id="zahl" aria-live="polite">0 von 5 gewählt</p></div>
 <p id="meldung" role="alert"></p>
 </form>
@@ -62,6 +63,6 @@
 </section></div></section>
 </main>
 <footer><div><img src="../img/logo.png" width="1200" height="605" loading="lazy" alt=""><p>Fragen an die Raben: <a href="mailto:anmeldung@die-grauen-raben.de">anmeldung@die-grauen-raben.de</a></p><p><a href="../impressum-disclaimer/">Impressum und Datenschutz</a></p></div></footer>
-<script src="schmiede.js?v=1"></script>
+<script src="schmiede.js?v=2"></script>
 </body>
 </html>
