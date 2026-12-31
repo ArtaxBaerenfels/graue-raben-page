@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rabenschmiede | Die Grauen Raben</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Fünf Eigenschaften wählen, fertig ist der Vorstellungstext für deinen Raben.">
+<meta property="og:title" content="Die Rabenschmiede">
+<meta property="og:description" content="Fünf Eigenschaften wählen, fertig ist der Vorstellungstext für deinen Raben.">
+<meta property="og:image" content="https://die-grauen-raben.de/img/burg.webp">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css?v=11">
+<style>
+.schmiede{max-width:1000px;margin:0 auto;font-size:19px}
+.schmiede label.feld{display:block;font-weight:700;margin-bottom:6px}
+.schmiede input[type=text]{width:100%;max-width:420px;font:inherit;padding:12px 14px;border:2px solid var(--tinte2);background:#ead2ae;color:var(--tinte);border-radius:0}
+.schmiede fieldset{border:0;padding:0;margin:30px 0 0;min-width:0}
+.schmiede legend{font-weight:700;padding:0;margin-bottom:10px}
+.wahl{display:flex;flex-wrap:wrap;gap:10px}
+.wahl label{position:relative;cursor:pointer}
+.wahl input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.wahl span{display:block;padding:10px 16px;border:2px solid var(--tinte2);color:var(--tinte)}
+.wahl input:hover+span{background:#e2c59b}
+.wahl input:checked+span{background:var(--knopf);border-color:var(--knopf);color:var(--weiss);font-weight:700}
+.wahl input:focus-visible+span,.schmiede input[type=text]:focus-visible,.schmiede button:focus-visible{outline:3px solid var(--knopf);outline-offset:3px}
+.wahl input:disabled{cursor:not-allowed}
+.wahl input:disabled+span{border-color:#a98a62;color:#6d5335;background:none}
+.schmiede button{font:inherit;font-weight:700;border:2px solid var(--tinte);background:none;color:var(--tinte);padding:12px 20px;margin:0;cursor:pointer;border-radius:0}
+.schmiede button.haupt{background:var(--tinte);color:var(--perg)}
+.schmiede button:hover{background:var(--knopf);border-color:var(--knopf);color:var(--weiss)}
+.reihe{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+.reihe p{margin:0}
+#meldung,#status{font-weight:700;min-height:1.6em;margin:14px 0 0}
+#ergebnis{margin-top:56px;padding-top:44px;border-top:2px solid var(--tinte2);scroll-margin-top:0}
+#ergebnis h2{margin:0 0 4px;font-size:clamp(36px,6vw,56px);overflow-wrap:anywhere}
+#ergebnis h2:focus{outline:0}
+#rtitel{font-size:21px;font-style:italic;margin:0 0 24px}
+#ergebnis .text{margin:0;max-width:39em}
+#text:focus-visible{outline:2px dashed var(--tinte2);outline-offset:10px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<header class="kopf"><div><a class="marke" href="../"><img src="../img/logo.png" width="1200" height="605" alt="">Die Grauen Raben</a><nav aria-label="Hauptmenü"><ul><li><a href="../die-raben/" aria-current="page">Die Raben</a></li><li><a href="../das-land-der-raben/">Rabenlande</a></li><li><a href="../geschichten/">Geschichten</a></li><li><a href="../ikonografie/">Bilder</a></li><li><a href="../veranstaltungen/">Veranstaltungen</a></li></ul></nav></div></header>
+<main id="inhalt">
+<section class="titel"><div class="in"><a class="zur" href="../die-raben/">Zurück zu den Raben</a><h1>Die Rabenschmiede</h1><p>Zu faul zum Schreiben? Wähle fünf Eigenschaften, den Rest erledigt die Schmiede.</p></div></section><section class="band perg"><div class="schmiede">
+<form id="schmiede" novalidate>
+<label class="feld" for="name">Name deines Raben</label><input type="text" id="name" maxlength="50" autocomplete="off" spellcheck="false">
+<fieldset><legend>Im Text heißt es</legend><div class="wahl"><label><input type="radio" name="form" value="er" checked><span>er</span></label><label><input type="radio" name="form" value="sie"><span>sie</span></label></div></fieldset>
+<fieldset><legend>Fünf Eigenschaften, ganz ehrlich</legend><div class="wahl" id="liste"></div></fieldset>
+<div class="reihe"><button class="haupt" type="submit">Text schmieden</button><button type="button" id="zufall">Zufällig wählen</button><button type="button" id="leeren">Auswahl leeren</button><p id="zahl" aria-live="polite">0 von 5 gewählt</p></div>
+<p id="meldung" role="alert"></p>
+</form>
+<noscript><p>Die Schmiede braucht JavaScript. Bitte schalte es im Browser ein.</p></noscript>
+<section id="ergebnis" aria-label="Dein Text" hidden>
+<div class="blatt"><h2 id="rname" tabindex="-1"></h2><p id="rtitel"></p><div class="text" id="text" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Vorstellungstext, bearbeitbar" spellcheck="false"></div></div>
+<div class="reihe"><button class="haupt" type="button" id="kopieren">Text kopieren</button><button type="button" id="teilen" hidden>Teilen</button><button type="button" id="neu">Noch einmal schmieden</button></div>
+<p id="status" role="status"></p>
+<p>Tippe in den Text, um ihn zu ändern. Gefällt er dir, schick ihn an Chris. Die Seite selbst speichert und verschickt nichts.</p>
+</section></div></section>
+</main>
+<footer><div><img src="../img/logo.png" width="1200" height="605" loading="lazy" alt=""><p>Fragen an die Raben: <a href="mailto:anmeldung@die-grauen-raben.de">anmeldung@die-grauen-raben.de</a></p><p><a href="../impressum-disclaimer/">Impressum und Datenschutz</a></p></div></footer>
+<script src="schmiede.js?v=1"></script>
+</body>
+</html>
